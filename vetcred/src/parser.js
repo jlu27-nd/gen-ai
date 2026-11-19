@@ -16,12 +16,12 @@ export function parseTranscript(text) {
    credits:/^\d+(?:\.\d+)?(?:\s*(?:semester|hours|credits|SH))*$/i.test(creditText)?Number.parseFloat(creditText):null,
    date:get(/^(?:Completion Date|Completed)\s*:\s*(.+)$/i),level:/^(?:lower|lower.division|lower.division baccalaureate|l)$/i.test(level)?'lower':/^(?:upper|upper.division|upper.division baccalaureate|u)$/i.test(level)?'upper':'unknown',
    status:/^(?:completed|passed)$/i.test(status)?'completed':'unknown',outcomes:get(/^(?:Learning Outcomes|Description|Topics)\s*:\s*(.+)$/i),verified:false,
-   evidence:{location:`${type}:lines-${start+1}-${start+block.length}`,type}};
+   evidence:{excerpt:block.join('\n').trim(),location:`${type}:lines-${start+1}-${start+block.length}`,type}};
  });
  // Conservative CCAF table support: ID | title | ISO date | semester credits | grade.
  if(!records.length && type==='CCAF') lines.forEach((line,index)=>{
   const m=line.match(/^\s*([A-Z][A-Z0-9-]*\s?\d[A-Z0-9-]*)\s*\|\s*([^|]+)\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*(\d+(?:\.\d+)?)\s*\|\s*([A-FPSUW][+-]?)\s*$/i);
-  if(m) records.push({sourceId:m[1].trim(),title:m[2].trim(),date:m[3],credits:Number(m[4]),level:'unknown',status:/^[ABCPS]/i.test(m[5])?'completed':'unknown',outcomes:'',verified:false,evidence:{location:`CCAF:line-${index+1}`,type}});
+  if(m) records.push({sourceId:m[1].trim(),title:m[2].trim(),date:m[3],credits:Number(m[4]),level:'unknown',status:/^[ABCPS]/i.test(m[5])?'completed':'unknown',outcomes:'',verified:false,evidence:{excerpt:line.trim(),location:`CCAF:line-${index+1}`,type}});
  });
  if(!records.length) throw new Error('No course rows could be extracted safely. Use the labeled sample format or paste a CCAF pipe-separated course table. Scanned PDFs require OCR outside this prototype.');
  if(records.length>100) throw new Error('Limit exceeded: use at most 100 course records.');
