@@ -1,14 +1,15 @@
 # VetCred
 
-VetCred translates military learning into evidence-backed, human-reviewed credit recommendations for the fictional **University of Notion Dame**. It **never awards credit**.
+VetCred helps a college reviewer decide whether a veteran’s military coursework could count toward a degree. The reviewer compares training with a fictional university syllabus and records an advisory decision. Only an institution can award credit.
 
-The self-contained application is in [`vetcred/`](vetcred/). This repository was empty when the prototype was added.
+**[Open the classroom prototype](https://vetcred-classroom-jon-lu-llc.vercel.app)** or [download the offline classroom edition](https://raw.githubusercontent.com/jlu27-nd/gen-ai/main/classroom/VetCred.html) and open the saved HTML file in a browser. Start with the Army sample, check both records against their source excerpts, then compare and inspect the evidence. The classroom edition supports samples, TXT and pasted text. The full Vite app also supports text-based PDF files.
+
+[Revision, five test results, peer feedback, risk response and draft AI disclosure](REVISION.md)
 
 ## Open the prototype
 
 - **Run locally:** follow the [quick start](vetcred/README.md#quick-start).
 - **Replit:** import this GitHub repository, select a Node.js environment, and press Run. The root `.replit` configuration opens the Vite app on port 5173. If automatic setup is unavailable, use the two commands in the quick start from a Replit Shell and run the dev server with `--host 0.0.0.0`. Replit hosting has not been provisioned by this repository.
-- **Live prototype:** [Open VetCred](https://jlu27-nd.github.io/gen-ai/). GitHub Pages serves the application from this repository's tested production build.
 
 ## First working slice
 
