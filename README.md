@@ -6,6 +6,10 @@ VetCred helps a college reviewer decide whether a veteran’s military coursewor
 
 [Revision, five test results, peer feedback, risk response and draft AI disclosure](REVISION.md)
 
+## Demo Video
+
+[Watch the narrated draft on Google Drive](https://drive.google.com/file/d/1Fm6bMeY0IBs1Ny4ueo3q0feuCd5fuEB2/view?usp=drivesdk). This walkthrough uses screen captures of the revised prototype and synthesized narration. The public classroom landing page was opened independently on November 19 without a GitHub sign-in prompt.
+
 ## Open the prototype
 
 - **Run locally:** follow the [quick start](vetcred/README.md#quick-start).
