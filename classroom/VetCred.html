@@ -1,0 +1,240 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VetCred classroom demo</title><style>:root{font-family:Inter,Segoe UI,Arial,sans-serif;color:#1d3832;background:#f6f5f0;font-synthesis:none;line-height:1.55}*{box-sizing:border-box}body{margin:0}header{max-width:1180px;margin:auto;padding:24px 36px;display:flex;align-items:center;gap:25px;border-bottom:1px solid #d6dfd8}.brand{font-size:25px;font-weight:750;text-decoration:none;display:flex;align-items:center;gap:12px;color:inherit}.mark{display:inline-grid;place-items:center;background:#1c5040;color:#fff;width:39px;height:43px;border-radius:5px 5px 18px 18px;font-family:Georgia,serif}header #clear{margin-left:auto}.badge{font-size:10px;font-weight:800;letter-spacing:1.3px;background:#e4ebe3;border:1px solid #cad6ca;padding:7px 12px;border-radius:30px;white-space:nowrap}main{max-width:1110px;margin:auto;padding:0 30px}.intro{padding:54px 0 36px;max-width:860px}.eyebrow{font-size:11px;font-weight:750;letter-spacing:2px;color:#55736a;margin:0 0 13px}h1{font-family:Georgia,serif;font-size:clamp(42px,6vw,66px);font-weight:400;line-height:1.05;letter-spacing:-2px;margin:14px 0 20px}h1 em{font-weight:400;color:#32725b}.lede{font-size:18px;max-width:640px;color:#4d635c}.notice{border-left:3px solid #b49952;padding:10px 17px;font-size:13px;max-width:800px;background:#eeeee3}.notice strong{display:block}.steps{display:flex;justify-content:space-between;border-top:1px solid #d4ddd5;padding:20px 0;font-size:12px;font-weight:700;color:#5d756b}.panel{border:1px solid #d8e0d8;border-radius:12px;background:#fff;padding:28px;margin:0 0 22px;box-shadow:0 3px 12px #183a2210}.section-head{display:flex;align-items:center;justify-content:space-between;gap:20px}h2{font-family:Georgia,serif;font-size:29px;font-weight:400;margin:0 0 15px}h3{font-size:18px;margin:4px 0 12px}p{margin:9px 0 17px}button{font:inherit;font-size:13px;font-weight:650;cursor:pointer;background:#edf2ed;color:#234c3c;border:1px solid #c6d6ca;border-radius:6px;padding:11px 17px}button:hover{background:#dce9df}button.primary{background:#20533f;color:#fff;border-color:#20533f}button.primary:hover{background:#153e2e}button.quiet{background:transparent}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #bb9432;outline-offset:3px}.sample-buttons{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.input-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:28px;margin:22px 0}label{display:block;font-size:13px;font-weight:650;margin:0 0 14px}label small{display:block;font-weight:400;color:#65776c}input,textarea,select{display:block;width:100%;border:1px solid #bdcdc1;border-radius:5px;background:#fcfdfb;color:#203e31;padding:10px;font:inherit;font-size:14px;margin-top:6px}textarea{resize:vertical}.subtle,small{font-size:12px;color:#5e7469}fieldset{border:1px solid #d4dfd5;border-radius:8px;padding:20px;margin:20px 0}legend{font-weight:700;padding:0 7px}legend small{font-weight:400}.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.check{display:flex;gap:10px;align-items:center;font-weight:400}.check input{width:auto;margin:0}.metrics{display:flex;gap:60px;padding:15px 0 20px}.metrics strong{display:block;font-family:Georgia,serif;font-size:36px;font-weight:400}.metrics span{display:block;font-size:12px;color:#5b7065}.confidence{text-align:right;font-size:25px;font-weight:700;color:#357157}.confidence small{display:block;font-size:10px;font-weight:400}.target{padding:18px;border:1px solid #d9e6dc;border-radius:6px;background:#f2f7f2;margin:15px 0}.target strong,.target span{display:block}.target span{font-size:12px;margin-top:5px}.gap{border-left:3px solid #bd9140;background:#fcf7e9;padding:14px 20px;font-size:13px}details{margin:16px 0}summary{cursor:pointer;font-weight:650;font-size:14px}li{margin-bottom:7px}.review{border-top:1px solid #dfe6df;margin-top:22px;padding-top:15px}.review .fields{grid-template-columns:1fr 1fr}.evidence{padding:12px 0;border-bottom:1px solid #e1e7e1;font-size:13px;overflow-wrap:anywhere}.evidence p{margin:6px 0}.catalog-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.catalog-grid article,.syllabus{background:#f6f8f3;padding:17px;border-radius:6px}.catalog-grid p{font-size:13px}a{color:#1a6249}footer{max-width:1050px;margin:40px auto;padding:20px 30px;border-top:1px solid #d2ddd4;font-size:13px}.error,.success{padding:14px 18px;margin-bottom:20px;border-radius:6px;font-size:14px}.error,.form-message:not(:empty){background:#fff0e9;color:#8e2f1d}.success{background:#e5efe6}.form-message:not(:empty){padding:12px}#message:empty{display:none}[hidden]{display:none!important}@media(max-width:650px){header{padding:18px;gap:10px}header .badge{display:none}main{padding:0 16px}.intro{padding-top:35px}.panel{padding:20px}.input-grid,.fields,.catalog-grid,.review .fields{grid-template-columns:1fr}.steps{font-size:10px;gap:12px}.metrics{gap:22px}.section-head{align-items:flex-start}.section-head .subtle{display:none}legend small{display:block}.confidence{font-size:21px}}@media print{header button,.intro,.steps,#message,#verification,main>.panel:first-of-type,footer,button,form{display:none!important}body{background:#fff;font-size:11px}main{max-width:none;padding:0}.panel{box-shadow:none;break-inside:avoid}details>*{display:block!important}summary{list-style:none}#results:before{content:'VetCred advisory packet — NO CREDIT AWARDED — synthetic institutional policy';display:block;font-weight:bold;margin:20px 0}}
+</style><div id="app"></div><script type="module">const samples={"jst":"SYNTHETIC DEMO — NOT AN OFFICIAL TRANSCRIPT\nJOINT SERVICES TRANSCRIPT (JST)\n\nCourse ID: SYN-JST-NET-101\nCourse Title: Network Operations Fundamentals\nCompletion Date: 2025-05-16\nStatus: Completed\nSemester Credits: 3\nLevel: lower\nLearning Outcomes: Explain networking and TCP layers; configure routing; troubleshoot network faults.\n\nCourse ID: SYN-JST-LEAD-201\nCourse Title: Team Leadership\nCompletion Date: 2025-08-20\nStatus: Completed\nSemester Credits: 3\nLevel: lower\nLearning Outcomes: Apply leadership methods; guide teams; plan communication.\n","ccaf":"SYNTHETIC DEMO — NOT AN OFFICIAL TRANSCRIPT\nCOMMUNITY COLLEGE OF THE AIR FORCE (CCAF)\n\nCourse ID: SYN-CCAF-LOG-101\nCourse Title: Logistics Fundamentals\nCompletion Date: 2025-04-03\nStatus: Completed\nSemester Credits: 3\nLevel: lower\nLearning Outcomes: Plan logistics and inventory processes; explain supply relationships.\n\nCourse ID: SYN-CCAF-COMP-101\nCourse Title: Computer Systems\nCompletion Date: 2025-07-10\nStatus: Completed\nSemester Credits: 3\nLevel: lower\nLearning Outcomes: Explain computing hardware and software.\n","challenge":"SYNTHETIC DEMO — NOT AN OFFICIAL TRANSCRIPT\nJOINT SERVICES TRANSCRIPT (JST)\n\nCourse ID: SYN-UNKNOWN-900\nCourse Title: Advanced Field Operations\nCompletion Date: 2025-02-04\nStatus: Completed\nSemester Credits: 3\nLevel: upper\nLearning Outcomes: Coordinate teams and logistics during field exercises.\n\nCourse ID: SYN-JST-NET-101\nCourse Title: Network Operations Fundamentals\nCompletion Date: 2025-01-01\nStatus: In progress\nSemester Credits: 3\nLevel: lower\nLearning Outcomes: Networking, TCP and routing.\n"};
+// All course descriptions, syllabi, policies and mappings below are invented.
+const version = 'UND-2026.1';
+const sources = [
+  {id:'ISU-CS', title:'Iowa State: Computer Science catalog', url:'https://catalog.iastate.edu/collegeofliberalartsandsciences/computerscience/index.html', use:'Inspiration for a 120 semester-credit degree, general education, major sequences and upper-level requirements.'},
+  {id:'OSU-BA', title:'Oregon State: Business Administration', url:'https://catalog.oregonstate.edu/college-departments/business/business-administration-ba-bs-hba-hbs/', use:'Inspiration for business core, major study and experiential learning. OSU uses quarter credits; this synthetic catalog uses semester credits, not copied credit values.'},
+  {id:'ISU-MIL', title:'Iowa State: Military and Veteran Students', url:'https://www.iastate.edu/admission-and-aid/admissions/military-and-nontraditonal-students/military-and-veteran-students', use:'Inspiration for human evaluation of JST/CCAF and ACE evidence. Does not establish an equivalency here.'},
+  {id:'OSU-MIL', title:'Oregon State: Admission', url:'https://catalog.oregonstate.edu/admission/', use:'Comparison of military transfer and institution-specific limits. Its quarter-credit limits are not adopted here.'},
+  {id:'JST', title:'JST frequently asked questions', url:'https://jst.doded.mil/jst/faq', use:'Context for military training records and credit recommendations; no live ACE lookup is performed.'}
+].map(s=>({...s, accessed:'2026-10-13'}));
+const rows = [
+ ['ENG101','College Writing','writing|argument|research','Draft an evidence-based argument|Evaluate and cite sources'],
+ ['COM101','Public Speaking','speaking|presentation|audience','Organize an oral presentation|Adapt delivery to an audience'],
+ ['MAT120','College Algebra','algebra|functions|equations','Solve linear and quadratic equations|Model quantitative relationships'],
+ ['MAT150','Applied Statistics','statistics|probability|data','Interpret descriptive statistics|Evaluate uncertainty in sample data'],
+ ['HIS110','United States History','history|government|sources','Interpret primary historical sources|Explain institutional change'],
+ ['PHI120','Ethics and Society','ethics|reasoning|responsibility','Compare ethical frameworks|Defend a reasoned position'],
+ ['PSY101','Introduction to Psychology','psychology|behavior|research','Explain learning and cognition|Interpret behavioral research'],
+ ['SOC101','Society and Institutions','society|institutions|culture','Analyze social institutions|Compare cultural perspectives'],
+ ['BIO101','Principles of Biology','biology|cells|ecology','Explain cellular processes|Analyze ecological systems'],
+ ['ENV110','Environmental Science','environment|ecology|sustainability','Assess environmental evidence|Explain sustainability tradeoffs'],
+ ['ART100','Arts and Interpretation','art|visual|culture','Interpret visual works|Relate art to cultural context'],
+ ['ENG210','Technical Communication','documentation|writing|technical','Write a technical report|Design usable instructions'],
+ ['CS101','Computing Foundations','computing|hardware|software','Explain computer architecture|Distinguish system and application software'],
+ ['CS110','Programming I','programming|variables|loops','Write programs with control flow|Test and debug simple programs'],
+ ['CS210','Data Structures','algorithms|structures|complexity','Implement common data structures|Analyze algorithm complexity'],
+ ['CS220','Computer Networks','networking|tcp|routing','Explain TCP/IP layers|Configure and troubleshoot a small network'],
+ ['CS230','Database Systems','database|sql|relational','Design a relational schema|Write and validate SQL queries'],
+ ['CS310','Cybersecurity Fundamentals','security|threats|access','Analyze common threats|Apply access controls and defense principles'],
+ ['CS320','Software Engineering','software|testing|requirements','Translate requirements into a design|Evaluate software with systematic tests'],
+ ['CS410','Computing Capstone','computing|project|evaluation','Deliver a scoped computing project|Evaluate design decisions'],
+ ['BUS101','Introduction to Business','business|organizations|markets','Compare organizational forms|Explain business functions'],
+ ['ACC201','Financial Accounting','accounting|statements|transactions','Record financial transactions|Interpret financial statements'],
+ ['ECO201','Microeconomics','economics|markets|supply','Model supply and demand|Explain market incentives'],
+ ['MGT210','Organizational Leadership','leadership|teams|communication','Apply team leadership methods|Plan and communicate a team objective'],
+ ['MGT310','Project Management','project|schedule|risk','Build a project schedule|Assess project risk and resources'],
+ ['MKT210','Principles of Marketing','marketing|customers|segmentation','Define a customer segment|Develop a marketing mix'],
+ ['FIN310','Business Finance','finance|valuation|budget','Evaluate financial alternatives|Prepare a capital budget'],
+ ['BUS410','Business Strategy Capstone','strategy|business|analysis','Analyze a business strategy|Defend an integrated business plan'],
+ ['LOG210','Supply Chain Foundations','logistics|inventory|supply','Plan an inventory cycle|Explain supply chain relationships'],
+ ['LOG310','Transportation Systems','transportation|distribution|routing','Compare distribution modes|Analyze a transport plan'],
+ ['LOG320','Operations Planning','operations|quality|capacity','Plan operational capacity|Evaluate quality metrics'],
+ ['LOG410','Supply Chain Capstone','logistics|project|analysis','Design a supply chain improvement|Evaluate cost and service tradeoffs'],
+ ['HSC101','Health Systems','health|systems|care','Describe health delivery systems|Explain care coordination'],
+ ['HSC210','Medical Terminology','medical|terminology|anatomy','Interpret common medical terms|Use anatomical terminology'],
+ ['HSC220','Emergency Care Principles','emergency|triage|assessment','Explain initial assessment|Prioritize simulated emergency scenarios'],
+ ['HSC310','Public Health','health|prevention|population','Interpret population health indicators|Design a prevention intervention'],
+ ['HSC320','Health Program Evaluation','health|evaluation|research','Develop evaluation criteria|Interpret program evidence'],
+ ['HSC410','Health Sciences Capstone','health|project|analysis','Plan a health systems project|Defend evidence-based recommendations'],
+ ['MGT320','Organizational Behavior','behavior|teams|organizations','Analyze group dynamics|Evaluate organizational change'],
+ ['RES300','Applied Research Methods','research|methods|evidence','Design a research question|Evaluate evidence quality']
+];
+const courses = rows.map(([id,title,tags,outcomes])=>({
+ id,title,credits:3,level:Number(id.match(/\d/)[0])>=3?'upper':'lower',
+ tags:tags.split('|'),outcomes:outcomes.split('|'),
+ syllabus:{id:`SYL-${id}`,version,description:`Synthetic syllabus: ${title}. Students practice ${tags.replaceAll('|',', ')} in guided exercises and an applied assignment.`,assessment:'Applied assignment 40%; scenario analysis 30%; final assessment 30%.',contactHours:45},
+ prerequisites:({CS210:['CS110'],CS310:['CS220'],CS320:['CS210'],FIN310:['ACC201'],LOG310:['LOG210'],HSC310:['HSC101']})[id]||[]
+}));
+const general=['ENG101','COM101','MAT120','MAT150','HIS110','PHI120','PSY101','SOC101','BIO101','ENV110','ART100','ENG210'];
+const programs = [
+ ['BS-CS','BS Computer Science',['CS101','CS110','CS210','CS220','CS230','CS310','CS320','CS410']],
+ ['BS-BA','BS Business Administration',['BUS101','ACC201','ECO201','MGT210','MGT310','MKT210','FIN310','BUS410']],
+ ['BS-LOG','BS Supply Chain Management',['BUS101','ACC201','ECO201','LOG210','LOG310','LOG320','MGT310','LOG410']],
+ ['BS-HSC','BS Health Sciences',['HSC101','HSC210','HSC220','HSC310','HSC320','RES300','MGT320','HSC410']]
+].map(([id,title,major])=>({id,title,totalCredits:120,general,major,buckets:{generalEducation:36,majorCore:24,approvedMajorElectives:24,freeElectives:36},upperDivisionMinimum:36,residencyMinimum:30,note:'Partial synthetic course catalog; elective selections and residency require an advisor. No graduation audit is performed.'}));
+const policy = {id:'POL-001',version,title:'Synthetic military learning review policy',militaryCreditCap:30,
+ rules:['Recommendations never award credit. Registrar action in an institutional system is outside this prototype.','Only completed, verified learning with sufficient semester-credit evidence is eligible.','An approved synthetic pathway requires an exact source identifier, eligible completion date, level and sufficient credits.','Without a pathway, topic matching is a discovery aid only; faculty must request and assess learning outcomes.','No duplicate target-course credit; the selected program determines general education, major or elective applicability.','Faculty reviews equivalence, an academic director reviews program fit, and a registrar prepares the advisory packet.','Maximum 30 military semester credits in this fictional policy; residency, existing credit and upper-division totals require separate institutional checks.']};
+const pathways = [
+ ['PATH-001','SYN-JST-NET-101','CS220'],['PATH-002','SYN-JST-LEAD-201','MGT210'],['PATH-003','SYN-CCAF-LOG-101','LOG210'],['PATH-004','SYN-CCAF-COMP-101','CS101']
+].map(([id,sourceId,target])=>({id,sourceId,target,minCredits:3,level:'lower',validFrom:'2024-01-01',validTo:'2027-12-31',approvedBy:'Fictional curriculum committee',version,synthetic:true}));
+
+const MAX_TEXT=300000;
+function parseTranscript(text) {
+ if(typeof text!=='string'||!text.trim()) throw new Error('Add a JST or CCAF document or load a synthetic example.');
+ if(text.length>MAX_TEXT) throw new Error('Text exceeds the 300,000 character limit. Use a shorter extract.');
+ const type=/\bCCAF\b|community college of the air force/i.test(text)?'CCAF':/\bJST\b|joint services transcript/i.test(text)?'JST':null;
+ if(!type) throw new Error('Document type not recognized. Use JST or CCAF text with its document heading.');
+ const lines=text.replaceAll('\r','').split('\n');
+ const starts=lines.map((s,i)=>/^\s*(?:Course ID|ACE (?:Identifier|ID)|Military Course ID)\s*:/i.test(s)?i:-1).filter(i=>i>=0);
+ const records=starts.map((start,n)=>{
+  const block=lines.slice(start,starts[n+1]??lines.length);
+  const get=pattern=>block.map(l=>l.match(pattern)?.[1]?.trim()).find(Boolean)||'';
+  const creditText=get(/^(?:Semester Credits|Credit Hours|Credits)\s*:\s*(.+)$/i);
+  const level=get(/^(?:Level|Academic Level)\s*:\s*(.+)$/i).toLowerCase();
+  const status=get(/^Status\s*:\s*(.+)$/i).toLowerCase();
+  return {sourceId:get(/^(?:Course ID|ACE (?:Identifier|ID)|Military Course ID)\s*:\s*(.+)$/i),title:get(/^(?:Course Title|Title|Course Name)\s*:\s*(.+)$/i),
+   credits:/^\d+(?:\.\d+)?(?:\s*(?:semester|hours|credits|SH))*$/i.test(creditText)?Number.parseFloat(creditText):null,
+   date:get(/^(?:Completion Date|Completed)\s*:\s*(.+)$/i),level:/^(?:lower|lower.division|lower.division baccalaureate|l)$/i.test(level)?'lower':/^(?:upper|upper.division|upper.division baccalaureate|u)$/i.test(level)?'upper':'unknown',
+   status:/^(?:completed|passed)$/i.test(status)?'completed':'unknown',outcomes:get(/^(?:Learning Outcomes|Description|Topics)\s*:\s*(.+)$/i),verified:false,
+   evidence:{excerpt:block.join('\n').trim(),location:`${type}:lines-${start+1}-${start+block.length}`,type}};
+ });
+ // Conservative CCAF table support: ID | title | ISO date | semester credits | grade.
+ if(!records.length && type==='CCAF') lines.forEach((line,index)=>{
+  const m=line.match(/^\s*([A-Z][A-Z0-9-]*\s?\d[A-Z0-9-]*)\s*\|\s*([^|]+)\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*(\d+(?:\.\d+)?)\s*\|\s*([A-FPSUW][+-]?)\s*$/i);
+  if(m) records.push({sourceId:m[1].trim(),title:m[2].trim(),date:m[3],credits:Number(m[4]),level:'unknown',status:/^[ABCPS]/i.test(m[5])?'completed':'unknown',outcomes:'',verified:false,evidence:{excerpt:line.trim(),location:`CCAF:line-${index+1}`,type}});
+ });
+ if(!records.length) throw new Error('No course rows could be extracted safely. Use the labeled sample format or paste a CCAF pipe-separated course table. Scanned PDFs require OCR outside this prototype.');
+ if(records.length>100) throw new Error('Limit exceeded: use at most 100 course records.');
+ return {type,records,warnings:['Review every extracted field against the original. Unsupported sections may have been omitted. No personal identifiers are needed.']};
+}
+async function readDocument(file) {
+ if(!file) throw new Error('Choose a PDF or text file.');
+ if(file.size>10*1024*1024) throw new Error('File exceeds the 10 MB limit.');
+ const ext=file.name.split('.').pop().toLowerCase();
+ if(ext==='txt') return file.text();
+ if(ext!=='pdf') throw new Error('Unsupported file. Choose a text-based PDF or UTF-8 TXT file.');
+ throw new Error('For PDFs, use the full application. The classroom edition accepts TXT and pasted text.');
+}
+
+function validateRecord(r) {
+ const errors=[];
+ if(!r.title?.trim()) errors.push('Missing course title');
+ if(!Number.isFinite(r.credits)||r.credits<=0||r.credits>30) errors.push('Missing or invalid semester credits');
+ if(!['lower','upper'].includes(r.level)) errors.push('Unknown academic level');
+ if(r.status!=='completed') errors.push('Completion not confirmed');
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(r.date||'') || Number.isNaN(Date.parse(r.date)) || new Date(r.date).toISOString().slice(0,10)!==r.date) errors.push('Missing or invalid completion date');
+ if(r.date && r.date>new Date().toISOString().slice(0,10)) errors.push('Completion date is in the future');
+ if(!r.verified) errors.push('Extracted fields need human verification');
+ return errors;
+}
+function recommend(records, programId) {
+ const program=programs.find(p=>p.id===programId);
+ if(!program) throw new Error('Choose a valid program.');
+ const used=new Set(); let total=0;
+ return records.map((r,index)=>{
+  const errors=validateRecord(r);
+  const pathway=pathways.find(p=>p.sourceId===r.sourceId && r.date>=p.validFrom && r.date<=p.validTo && r.level===p.level && r.credits>=p.minCredits);
+  const words=new Set(`${r.title} ${r.outcomes||''}`.toLowerCase().match(/[a-z]+/g)||[]);
+  const candidates=courses.map(c=>({course:c,hits:c.tags.filter(t=>words.has(t))})).filter(c=>c.hits.length).sort((a,b)=>b.hits.length/b.course.tags.length-a.hits.length/a.course.tags.length||a.course.id.localeCompare(b.course.id));
+  const candidate=pathway?{course:courses.find(c=>c.id===pathway.target),hits:[]}:candidates[0];
+  const course=candidate?.course;
+  const match=course?candidate.hits.length/course.tags.length:0;
+  let confidence=pathway?95:Math.round(match*55);
+  let kind=pathway?'pathway':'faculty-assessment';
+  if(!course) {errors.push('No supported course candidate. Request a syllabus or ACE evidence.');kind='insufficient-evidence';}
+  if(!pathway && course) errors.push('No approved pathway. Topic overlap does not establish outcome equivalence.');
+  if(course && r.credits<course.credits) errors.push('Insufficient source credits for this course');
+  if(course && r.level!==course.level) errors.push('Academic level differs from the candidate course');
+  if(course && used.has(course.id)) errors.push('Duplicate target course: no additional credits proposed');
+  if(course && total+course.credits>policy.militaryCreditCap) errors.push('Synthetic military-credit cap exceeded');
+  if(errors.length) confidence=Math.min(confidence,40);
+  const credits=errors.length?0:course.credits;
+  if(credits) {used.add(course.id);total+=credits;}
+  return {id:`R${index+1}`,record:{...r},course:course||null,pathway:pathway||null,kind,confidence,credits,
+   applicability:course?(program.major.includes(course.id)?'Major core':program.general.includes(course.id)?'General education':'Elective candidate — advisor confirmation needed'):'Unassigned',
+   rationale:pathway?`Exact identifier matches ${pathway.id}; completion date, lower/upper level and source credits meet its synthetic conditions.`:course?`Shared topic terms: ${candidate.hits.join(', ')}. This is a search lead, not evidence of equivalent learning.`:'The catalog has no supported match for these learning details.',
+   gaps:errors,evidence:[{id:r.evidence?.location||'manually-entered',type:'Transcript extraction',detail:`${r.sourceId||'Unidentified course'}; ${r.title}; ${r.credits??'?'} credits; ${r.date||'date unknown'}. Verify against the original.`},...(course?[{id:course.syllabus.id,type:'Synthetic syllabus',detail:course.outcomes.join('; ')}]:[]),...(pathway?[{id:pathway.id,type:'Synthetic approved pathway',detail:`${pathway.sourceId} → ${pathway.target}; ${pathway.validFrom} through ${pathway.validTo}`}]:[]),{id:policy.id,type:'Synthetic policy',detail:policy.rules.join(' ')}],
+   state:'pending-faculty',history:[]};
+ });
+}
+function review(item,{role,action,note}) {
+ if(!note?.trim()) throw new Error('Add a review rationale before saving.');
+ const expected={'pending-faculty':'Faculty','pending-director':'Academic director','pending-registrar':'Registrar'}[item.state];
+ if(!expected || role!==expected) throw new Error(`This item requires ${expected||'a new analysis'} before another decision.`);
+ if(!['advance','reject','request-evidence'].includes(action)) throw new Error('Invalid review action.');
+ if(action==='advance' && item.gaps.length) throw new Error('Resolve evidence gaps in the input and analyze again before advancing.');
+ const next=action==='reject'?'not-recommended':action==='request-evidence'?'needs-evidence':({'pending-faculty':'pending-director','pending-director':'pending-registrar','pending-registrar':'review-complete'})[item.state];
+ return {...item,state:next,credits:action==='advance'?item.credits:0,history:[...item.history,{role,action,note:note.trim(),from:item.state,to:next,at:new Date().toISOString()}]};
+}
+function packet(items,programId) {
+ if(!items.length) throw new Error('Analyze a transcript before exporting.');
+ return {schemaVersion:1,catalogVersion:version,generatedAt:new Date().toISOString(),institution:'University of Notion Dame — fictional',programId,
+  notice:'ADVISORY ONLY. No credit awarded. Simulated AI and unauthenticated demonstration reviewers. Validate original records and current institutional policy.',
+  proposedSemesterCredits:items.reduce((n,r)=>n+r.credits,0),reviewComplete:items.every(i=>['review-complete','not-recommended','needs-evidence'].includes(i.state)),recommendations:items};
+}
+function csvExport(items) {
+ const cell=v=>{let s=String(v??'');if(/^[=+\-@\t\r]/.test(s.trimStart())) s="'"+s;return '"'+s.replaceAll('"','""')+'"';};
+ const rows=[['Recommendation','Source course','Target course','Proposed semester credits','Confidence heuristic (not probability)','Status','Rationale','Evidence IDs','Review notes','Notice'],...items.map(i=>[i.id,i.record.title,i.course?.id,i.credits,i.confidence,i.state,i.rationale,i.evidence.map(e=>e.id).join('; '),i.history.map(h=>`${h.role}: ${h.note}`).join('; '),'ADVISORY ONLY; no credit awarded; synthetic policy'])];
+ return rows.map(r=>r.map(cell).join(',')).join('\r\n');
+}
+
+
+
+
+
+const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let records=[],items=[],selectedProgram=programs[0].id,revision=0;
+document.querySelector('#app').innerHTML=`
+ <header><a class="brand" href="./"><span class="mark">V</span> VetCred</a><span class="badge">CLASSROOM DEMO</span><button id="clear" class="quiet">Clear session</button></header>
+ <main><section class="intro"><p class="eyebrow">MILITARY LEARNING → ACADEMIC POSSIBILITY</p><h1>Could military training count<br><em>toward a degree?</em></h1><p class="lede">Take the role of a college reviewer. Compare a veteran’s training with a course syllabus, inspect the evidence, and decide whether to recommend transfer credit.</p><div class="notice"><strong>Recommendations. Never credit awards.</strong> University of Notion Dame is fictional. AI recommendations are simulated using transparent rules. Review roles are demonstrations.</div></section>
+ <div class="steps"><span>01 &nbsp; Add learning</span><span>02 &nbsp; Verify & compare</span><span>03 &nbsp; Review & export</span></div>
+ <div id="message" role="status" aria-live="polite"></div>
+ <section class="panel" aria-labelledby="input-title"><div class="section-head"><div><p class="eyebrow">01 / START HERE</p><h2 id="input-title">Add a transcript</h2></div><span class="subtle">Processed in your browser</span></div>
+ <p>Try a synthetic example, or upload a text-based JST or CCAF text file. Documents are held in memory; refreshing or clearing discards this session. Use synthetic data for classroom demonstrations.</p>
+ <div class="sample-buttons"><button data-sample="jst">Start with an Army transcript (JST)</button><button data-sample="ccaf">Try an Air Force transcript (CCAF)</button><button data-sample="challenge" class="quiet">Try ambiguous example</button></div>
+ <div class="input-grid"><div><label for="file">Upload document <small>TXT · up to 10 MB · 50 pages</small></label><input id="file" type="file" accept=".txt"><label for="program">Compare against a degree program</label><select id="program">${programs.map(p=>`<option value="${p.id}">${p.title}</option>`).join('')}</select><p class="subtle">No account, API key, or transcript upload to a server. Exports stay on your device.</p></div><div><label for="transcript">Or paste transcript text</label><textarea id="transcript" rows="9" placeholder="JOINT SERVICES TRANSCRIPT (JST)&#10;Course ID: ...&#10;Course Title: ...&#10;Completion Date: YYYY-MM-DD&#10;Status: Completed&#10;Semester Credits: 3&#10;Level: lower&#10;Learning Outcomes: ..."></textarea></div></div>
+ <button id="extract" class="primary">Extract learning →</button><p class="subtle">Limited document layouts are supported. Extraction errors are shown for correction; scanned PDFs need external OCR.</p></section>
+ <section id="verification" class="panel" hidden></section><section id="results" hidden></section>
+ <section class="panel"><details><summary>Explore the fictional university & source notes</summary><p>${version} · ${courses.length} synthetic courses · ${programs.length} programs · all credits are semester credits.</p><p>Catalog structure was informed by the public sources below. Course descriptions, outcomes, syllabi, policies, mappings, and approvals are invented; no real university or ACE endorses these recommendations.</p><div class="catalog-grid">${programs.map(p=>`<article><h3>${p.title}</h3><p>120 credits: 36 general education + 24 major core + 24 approved major electives + 36 free electives.</p><p>36 upper-division credits and 30 residency credits required. This is not a graduation audit.</p><small>Major core: ${p.major.join(', ')}</small></article>`).join('')}</div><h3>Source register</h3>${sources.map(s=>`<p><a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.title}</a> <small>Accessed ${s.accessed}</small><br>${s.use}</p>`).join('')}<h3>${policy.id}: ${policy.title}</h3><ul>${policy.rules.map(r=>`<li>${r}</li>`).join('')}</ul><details><summary>View all synthetic course syllabi</summary>${courses.map(c=>`<article class="syllabus"><h3>${c.id} · ${c.title}</h3><p>${c.credits} credits · ${c.level} division · ${c.syllabus.id}</p><p>${c.syllabus.description}</p><ul>${c.outcomes.map(o=>`<li>${o}</li>`).join('')}</ul><p>${c.syllabus.assessment} Contact hours: ${c.syllabus.contactHours}. Prerequisites: ${c.prerequisites.join(', ')||'None'}.</p></article>`).join('')}</details></details></section>
+ </main><footer>VetCred · Evidence for a decision. The decision stays human.<br><small>Synthetic educational prototype · No credit awarded · No live AI model</small></footer>`;
+const $=s=>document.querySelector(s);
+function message(text,error=false){$('#message').textContent=text;$('#message').className=error?'error':'success';}
+function invalidate(){revision++;items=[];$('#results').hidden=true;$('#results').innerHTML='';}
+function resetExtraction(){invalidate();records=[];$('#verification').hidden=true;$('#verification').innerHTML='';}
+$('#clear').onclick=()=>{resetExtraction();$('#transcript').value='';$('#file').value='';message('Session cleared. No transcript or review data retained.');};
+$('#transcript').oninput=resetExtraction;
+$('#program').onchange=e=>{selectedProgram=e.target.value;invalidate();message('Program changed. Analyze again to update applicability.');};
+document.querySelectorAll('[data-sample]').forEach(button=>button.onclick=async()=>{
+ resetExtraction();const token=revision;
+ try {const text=samples[button.dataset.sample];if(token!==revision)return;$('#transcript').value=text;$('#file').value='';extract();}catch(e){message(e.message,true);}
+});
+$('#file').onchange=async e=>{
+ const file=e.target.files[0];resetExtraction();$('#transcript').value='';const token=revision;
+ try{message('Reading document locally…');const text=await readDocument(file);if(token!==revision)return;$('#transcript').value=text;extract();}catch(error){if(token===revision)message(error.message,true);}
+};
+function extract(){
+ resetExtraction();
+ try{const parsed=parseTranscript($('#transcript').value);records=parsed.records;renderVerification();message(`${records.length} ${parsed.type} learning records extracted. ${parsed.warnings[0]}`);}
+ catch(error){message(error.message,true);}
+}
+$('#extract').onclick=extract;
+function renderVerification(){
+ $('#verification').hidden=false;
+ $('#verification').innerHTML=`<p class="eyebrow">02 / VERIFY THE EVIDENCE</p><h2>Check what we extracted</h2><p>Correct fields against the original, then confirm each record. Changing the input or program clears previous recommendations and decisions.</p>${records.map((r,i)=>`<fieldset data-record="${i}"><legend>Learning record ${i+1} <small>${escape(r.evidence.location)}</small></legend><div class="fields"><label>Source course ID<input data-key="sourceId" value="${escape(r.sourceId)}"></label><label>Course title<input data-key="title" value="${escape(r.title)}"></label><label>Semester credits<input data-key="credits" type="number" min="0.5" max="30" step="0.5" value="${r.credits??''}"></label><label>Completion date<input data-key="date" type="date" value="${escape(r.date)}"></label><label>Academic level<select data-key="level">${['unknown','lower','upper'].map(v=>`<option ${r.level===v?'selected':''}>${v}</option>`).join('')}</select></label><label>Completion status<select data-key="status">${['unknown','completed'].map(v=>`<option ${r.status===v?'selected':''}>${v}</option>`).join('')}</select></label></div><label>Learning outcomes / topics<textarea data-key="outcomes" rows="2">${escape(r.outcomes)}</textarea></label><label class="source-excerpt"><strong>Source excerpt</strong><pre style="white-space:pre-wrap">${escape(r.evidence.excerpt)}</pre></label><label class="check"><input type="checkbox" data-key="verified"> I checked these extracted fields against the source.</label></fieldset>`).join('')}<button id="analyze" class="primary">Compare learning & build recommendations →</button>`;
+ document.querySelectorAll('[data-record]').forEach(fieldset=>fieldset.oninput=e=>{
+  const key=e.target.dataset.key;if(!key)return;
+  const r=records[Number(fieldset.dataset.record)];r[key]=key==='credits'?(e.target.value===''?null:Number(e.target.value)):key==='verified'?e.target.checked:e.target.value;
+  if(key!=='verified'){r.verified=false;fieldset.querySelector('[data-key="verified"]').checked=false;}
+  invalidate();
+ });
+ $('#analyze').onclick=()=>{try{if(records.some(record=>!record.verified))throw new Error('Check each record against its source before comparing courses.');items=recommend(records,selectedProgram);renderResults();message('Recommendations ready. Read the evidence and complete the human review steps.');$('#results').scrollIntoView({behavior:'smooth',block:'start'});}catch(e){message(e.message,true);}};
+}
+function renderResults(){
+ $('#results').hidden=false;
+ const proposed=items.reduce((n,r)=>n+r.credits,0);
+ $('#results').innerHTML=`<section class="panel"><p class="eyebrow">03 / A HUMAN MAKES THE CALL</p><div class="section-head"><h2>Review recommendations</h2><span class="badge">ADVISORY ONLY</span></div><div class="metrics"><div><strong>${items.length}</strong><span>learning records</span></div><div><strong>${proposed}</strong><span>proposed semester credits</span></div><div><strong>${items.filter(i=>i.gaps.length).length}</strong><span>need more evidence</span></div></div><p class="subtle">Confidence is an uncalibrated evidence heuristic, not a probability: 95 for an eligible synthetic pathway; topic overlap × 55 otherwise; capped at 40 when a gap exists. No live AI or ACE verification.</p></section>
+ ${items.map((item,i)=>`<article class="panel recommendation"><div class="section-head"><div><p class="eyebrow">${item.id} / ${escape(item.record.sourceId)}</p><h3>${escape(item.record.title)}</h3></div><span class="confidence">${item.confidence}/100<small>evidence heuristic</small></span></div><div class="target"><strong>${item.course?escape(item.course.id+' · '+item.course.title):'No supported match'}</strong><span>${item.credits} credits proposed · ${escape(item.applicability)}</span></div><p>${escape(item.rationale)}</p>${item.gaps.length?`<div class="gap"><strong>Evidence gaps — do not advance</strong><ul>${item.gaps.map(g=>`<li>${escape(g)}</li>`).join('')}</ul></div>`:''}<details><summary>Inspect rationale & cited evidence (${item.evidence.length})</summary>${item.evidence.map(e=>`<div class="evidence"><strong>${escape(e.id)} · ${escape(e.type)}</strong><p>${escape(e.detail)}</p></div>`).join('')}${item.course?`<p>Assessment: ${escape(item.course.syllabus.assessment)}<br>Prerequisites: ${item.course.prerequisites.join(', ')||'None'}; prerequisite satisfaction must be assessed separately.</p>`:''}</details><div class="review"><p><strong>Review status:</strong> ${escape(item.state)}</p>${item.state.startsWith('pending-')?`<form data-review="${i}"><div class="fields"><label>Demo reviewer role<select name="role"><option>Faculty</option><option>Academic director</option><option>Registrar</option></select></label><label>Decision<select name="action"><option value="advance">Endorse and advance advisory review</option><option value="request-evidence">Request more evidence</option><option value="reject">Do not recommend</option></select></label></div><label>Review rationale<textarea name="note" required maxlength="2000" rows="2" placeholder="Explain your decision and cite supporting evidence."></textarea></label><button type="submit">Save review decision</button><p class="form-message" role="status"></p></form>`:'<p>To reconsider this decision, correct or reconfirm the input and run a new analysis.</p>'}${item.history.length?`<details><summary>Review history (${item.history.length})</summary><ol>${item.history.map(h=>`<li>${escape(h.role)} · ${escape(h.action)} · ${escape(h.at)}<p>${escape(h.note)}</p></li>`).join('')}</ol></details>`:''}</div></article>`).join('')}
+ <section class="panel"><h2>Take the evidence with you</h2><p>Export a draft at any time; unresolved reviews stay labeled. JSON includes extracted learning, citations and the full decision history. CSV summarizes the review. Files may contain what you entered—keep real records private.</p><div class="sample-buttons"><button id="json" class="primary">Export review packet (JSON)</button><button id="csv">Export summary (CSV)</button><button id="print" class="quiet">Print / save PDF</button></div></section>`;
+ document.querySelectorAll('[data-review]').forEach(form=>{
+  const i=Number(form.dataset.review);
+  form.elements.role.value={'pending-faculty':'Faculty','pending-director':'Academic director','pending-registrar':'Registrar'}[items[i].state];
+  form.onsubmit=e=>{e.preventDefault();try{items[i]=review(items[i],Object.fromEntries(new FormData(form)));renderResults();message('Review decision recorded in this session. No credit awarded.');}catch(error){form.querySelector('.form-message').textContent=error.message;}};
+ });
+ $('#json').onclick=()=>download('vetcred-advisory.json',JSON.stringify(packet(items,selectedProgram),null,2),'application/json');
+ $('#csv').onclick=()=>download('vetcred-advisory.csv',csvExport(items),'text/csv;charset=utf-8');
+ $('#print').onclick=()=>window.print();
+}
+function download(name,text,type){const url=URL.createObjectURL(new Blob([text],{type}));const link=document.createElement('a');link.href=url;link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);message('Export created on your device. Advisory only; no credit awarded.');}
+</script></html>
