@@ -28,7 +28,9 @@ ChatGPT Codex helped interpret anonymized peer feedback, revise code and instruc
 
 ## Demo Video
 
-[Watch the narrated draft on Google Drive](https://drive.google.com/file/d/1Fm6bMeY0IBs1Ny4ueo3q0feuCd5fuEB2/view?usp=drivesdk). [Download the silent MP4 for recording a new voiceover](https://raw.githubusercontent.com/jlu27-nd/gen-ai/main/media/VetCred-voiceover-ready.mp4). The silent cut preserves the checkpoint visuals. The linked Drive file has viewer access for both course reviewers. This walkthrough uses screen captures of the revised prototype and synthesized narration. The public classroom landing page was opened independently on November 19 without a GitHub sign-in prompt.
+[Watch Jonathan Lu’s final narrated VetCred walkthrough on Google Drive](https://drive.google.com/file/d/1IbjZw38STJkajyFGnhIuhYLbSK0-MKfc/view?usp=drive_link).
+
+[Checkpoint draft with synthesized narration](https://drive.google.com/file/d/1Fm6bMeY0IBs1Ny4ueo3q0feuCd5fuEB2/view) · [Silent recording copy](https://raw.githubusercontent.com/jlu27-nd/gen-ai/main/media/VetCred-voiceover-ready.mp4)
 
 ## Open the prototype
 
