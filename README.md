@@ -4,11 +4,31 @@ VetCred helps a college reviewer decide whether a veteran’s military coursewor
 
 **[Open the classroom prototype](https://vetcred-classroom-jon-lu-llc.vercel.app)** or [download the offline classroom edition](https://raw.githubusercontent.com/jlu27-nd/gen-ai/main/classroom/VetCred.html) and open the saved HTML file in a browser. Start with the Army sample, check both records against their source excerpts, then compare and inspect the evidence. The classroom edition supports samples, TXT and pasted text. The full Vite app also supports text-based PDF files.
 
-[Revision, five test results, peer feedback, risk response and draft AI disclosure](REVISION.md)
+## Final project
+
+Jonathan Lu · University of Notre Dame ESTEEM · December 3, 2026
+
+| Component | Open |
+| --- | --- |
+| Final product requirements | [PRD and interpretation of evidence](prd-final.md) |
+| Implementation and ethics | [Reflection on judgment, safeguards and entrepreneurial learning](implementation-ethics.md) |
+| Submitted checkpoint | [November checkpoint snapshot](https://github.com/jlu27-nd/gen-ai/tree/b54bf49d6de623c1405c5400d90573315c6f2c86) · [Current source](vetcred/src/) · [Synthetic sample inputs](vetcred/public/samples/) |
+| Tests and feedback | [Five checkpoint browser cases and before/after result](REVISION.md#evaluation) · [Peer response](REVISION.md#peer-feedback-and-decisions) · [Test code](vetcred/tests/) |
+| Risk and AI use | [Checkpoint risk response](REVISION.md#risk-and-ai-use) · [Final disclosure](#ai-use-disclosure) |
+| Presentation | [Jonathan’s slide and one-minute speaker notes](https://docs.google.com/presentation/d/1YesO2X2WDcXVxNWJ7is9wR9YFHJX4QGlXnkLyWfdr_8/edit#slide=id.h53192eb29bbe738e_64_0) |
+| Walkthrough | [Demo video and recording copy](#demo-video) |
+
+**Try the decision that changed the design.** After comparing the Army records, change the first record’s semester credits to 12. Its confirmation clears and the old results disappear. Compare again before rechecking the record to see the safeguard. Then load the ambiguous sample, verify its records, and request evidence with a short rationale. Export JSON to inspect the decision history.
+
+The final edition keeps the checkpoint rules and examples. It adds a count of source-checked records and puts the original transcript excerpt inside each recommendation’s evidence panel, where faculty make the decision.
+
+## AI-use disclosure
+
+ChatGPT Codex helped interpret anonymized peer feedback, revise code and instructions, exercise synthetic inputs and draft evaluation notes at the checkpoint. For the final, it also helped draft and edit the PRD and reflection, reconcile the slide’s score with the code, adapt the pitch notes, refine the evidence interface, prepare a silent copy of the existing walkthrough and check the materials. The checkpoint video uses synthesized narration. The product itself runs deterministic rules locally. The project includes no evaluation of a live model. The [original disclosure](REVISION.md#draft-ai-use-disclosure-for-author-review) is retained with the checkpoint evidence.
 
 ## Demo Video
 
-[Watch the narrated draft on Google Drive](https://drive.google.com/file/d/1Fm6bMeY0IBs1Ny4ueo3q0feuCd5fuEB2/view?usp=drivesdk). This walkthrough uses screen captures of the revised prototype and synthesized narration. The public classroom landing page was opened independently on November 19 without a GitHub sign-in prompt.
+[Watch the narrated draft on Google Drive](https://drive.google.com/file/d/1Fm6bMeY0IBs1Ny4ueo3q0feuCd5fuEB2/view?usp=drivesdk). [Download the silent MP4 for recording a new voiceover](https://raw.githubusercontent.com/jlu27-nd/gen-ai/main/media/VetCred-voiceover-ready.mp4). The silent cut preserves the checkpoint visuals. The linked Drive file has viewer access for both course reviewers. This walkthrough uses screen captures of the revised prototype and synthesized narration. The public classroom landing page was opened independently on November 19 without a GitHub sign-in prompt.
 
 ## Open the prototype
 
